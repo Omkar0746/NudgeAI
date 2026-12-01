@@ -1,4 +1,4 @@
-package com.example.nudgeai.ui.theme
+package com.example.nudgeai.core.designsystem
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
